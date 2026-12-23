@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Nguyễn Hoàng Quốc Dũng, Video Editor</title>
+<meta name="description" content="Showreel 2026 và video đã dựng: món ăn, cưới, gym, nhà máy, homestay, motion graphic, giáo dục, y tế, du lịch, sự kiện.">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#ffd9c0">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Nguyễn Hoàng Quốc Dũng, Video Editor">
+<meta property="og:description" content="Showreel 2026 và video theo từng lĩnh vực.">
+<meta property="og:url" content="https://darriz1101.github.io/">
+<meta property="og:image" content="https://darriz1101.github.io/img/chia-se.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="preload" href="font/pjs-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="video/bia.webp" as="image" fetchpriority="high">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#du-an">Tới phần dự án</a>
+
+<header class="nav">
+  <a class="me" href="#showreel"><img src="img/i-playbtn.webp" alt="" width="32" height="32">Quốc Dũng</a>
+  <nav aria-label="Chính">
+    <a class="wide" href="#showreel">Showreel</a>
+    <details id="menu"><summary>Dự án</summary><div class="drop" id="drop"></div></details>
+    <a href="#lien-he">Liên hệ</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero" id="showreel">
+    <div class="ground" id="g1"></div><div class="ground" id="g2"></div>
+    <div class="deco" id="hero-deco" aria-hidden="true"></div>
+    <div class="plate">
+      <h1><picture>
+        <source media="(max-width:760px)" srcset="img/ten-2.webp" width="1183" height="394">
+        <img src="img/ten-1.webp" width="1835" height="195" alt="Nguyễn Hoàng Quốc Dũng" fetchpriority="high">
+      </picture></h1>
+      <p>Video Editor</p>
+    </div>
+    <div class="player" id="player">
+      <video id="teaser" muted loop playsinline preload="none" poster="video/bia.webp" aria-hidden="true" tabindex="-1"></video>
+      <video id="full" playsinline controls preload="none" hidden aria-label="Showreel 2026"></video>
+      <button id="phat" type="button"><img src="img/i-playbtn.webp" alt="" width="104" height="104"><span>Xem showreel 1:27</span></button>
+    </div>
+    <div class="chapters" id="chapters" role="group" aria-label="Các phần trong showreel"></div>
+  </section>
+
+  <div id="du-an"></div>
+
+  <section class="sec contact" id="lien-he">
+    <div class="ground"></div>
+    <div class="deco" id="end-deco" aria-hidden="true"></div>
+    <div class="card-end">
+      <h2>Nguyễn Hoàng Quốc Dũng</h2>
+      <p>Video Editor</p>
+    </div>
+    <div class="ways">
+      <div class="way"><a id="tel"><img src="img/i-phone.webp" alt="" width="52" height="52"><span></span></a><button type="button" data-copy="dienThoai" aria-label="Chép số điện thoại">Chép<span class="wide">&nbsp;số</span></button></div>
+      <div class="way"><a id="mail"><img src="img/i-mail.webp" alt="" width="52" height="40"><span></span></a><button type="button" data-copy="email" aria-label="Chép email">Chép<span class="wide">&nbsp;email</span></button></div>
+    </div>
+    <p class="foot">Video trong phần dự án là đoạn trích ngắn, không có tiếng.</p>
+  </section>
+</main>
+
+<dialog id="box" aria-labelledby="box-ten">
+  <div class="stage"><video id="box-video" muted loop playsinline></video></div>
+  <div class="info">
+    <div><h3 id="box-ten"></h3><p id="box-loai"></p></div>
+    <a id="box-link" target="_blank" rel="noopener" hidden>Xem bản đầy đủ</a>
+    <div class="ctl"><button type="button" id="truoc" aria-label="Video trước">‹</button><button type="button" id="sau" aria-label="Video sau">›</button><button type="button" id="dong">Đóng</button></div>
+  </div>
+</dialog>
+<div id="bao" role="status" aria-live="polite"></div>
+<noscript><p style="padding:24px">Trang cần JavaScript để phát video. Liên hệ: quocdung111285@gmail.com</p></noscript>
+
+<script src="noi-dung.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
